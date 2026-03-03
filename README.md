@@ -1,5 +1,7 @@
 # Scope-Moondream
 
+[![View on Daydream](https://img.shields.io/badge/Daydream-View%20Plugin-orange)](https://app.daydream.live/nodes/moondream)
+
 Real-time vision language model plugin for [Daydream Scope](https://github.com/daydreamlive/scope), powered by [Moondream2](https://github.com/m87-labs/moondream). Processes live video frames through Moondream's vision capabilities and overlays results directly on the output stream.
 
 ## Features
